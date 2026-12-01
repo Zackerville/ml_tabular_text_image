@@ -27,8 +27,8 @@
       "f1_macro": 0.9318802241076852,
       "f1_pos": NaN,
       "roc_auc": NaN,
-      "fit_time_s": 11.769479000009596,
-      "predict_time_s": 0.03930129995569587
+      "fit_time_s": 21.560389383999905,
+      "predict_time_s": 0.06254459000001589
     },
     "test": {
       "accuracy": 0.9285526315789474,
@@ -49,20 +49,20 @@
       "dropout": 0.2
     },
     "val": {
-      "accuracy": 0.93225,
-      "precision_macro": 0.9325113487742777,
-      "recall_macro": 0.9322499999999999,
-      "f1_macro": 0.9321233506450988,
+      "accuracy": 0.9330833333333334,
+      "precision_macro": 0.9330407740846409,
+      "recall_macro": 0.9330833333333333,
+      "f1_macro": 0.933032612715771,
       "f1_pos": NaN,
       "roc_auc": NaN,
-      "fit_time_s": 4.453661900013685,
-      "predict_time_s": 0.02289519994519651
+      "fit_time_s": 7.928718520000075,
+      "predict_time_s": 0.06299667899997985
     },
     "test": {
-      "accuracy": 0.9284210526315789,
-      "precision_macro": 0.9288136458615277,
-      "recall_macro": 0.9284210526315789,
-      "f1_macro": 0.9283096731916365,
+      "accuracy": 0.9286842105263158,
+      "precision_macro": 0.9287472308338118,
+      "recall_macro": 0.9286842105263157,
+      "f1_macro": 0.9286912962715363,
       "f1_pos": NaN,
       "roc_auc": NaN
     }
@@ -78,41 +78,41 @@
       "max_len": 128,
       "evals_per_epoch": 2
     },
-    "train_time_s": 862.9899689001031,
+    "train_time_s": 1086.5642426910001,
     "val": {
-      "accuracy": 0.9495,
-      "precision_macro": 0.9496281490148272,
-      "recall_macro": 0.9495,
-      "f1_macro": 0.9495251928784147,
+      "accuracy": 0.9501666666666667,
+      "precision_macro": 0.9502243880086594,
+      "recall_macro": 0.9501666666666666,
+      "f1_macro": 0.9501590239683525,
       "f1_pos": NaN,
       "roc_auc": NaN
     },
     "test": {
-      "accuracy": 0.9482894736842106,
-      "precision_macro": 0.9483493497900741,
-      "recall_macro": 0.9482894736842106,
-      "f1_macro": 0.9482586753968524,
+      "accuracy": 0.9501315789473684,
+      "precision_macro": 0.9501894026123049,
+      "recall_macro": 0.9501315789473684,
+      "f1_macro": 0.9501224625678893,
       "f1_pos": NaN,
       "roc_auc": NaN
     }
   },
-  "runtime_min": 21.8,
+  "runtime_min": 39.8,
   "env": {
-    "python": "3.11.9",
-    "platform": "Windows-10-10.0.19045-SP0",
-    "cpu_count": 16,
+    "python": "3.13.16",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "cpu_count": 2,
     "quick_run": false,
     "numpy": "2.4.6",
-    "pandas": "3.1.1",
-    "sklearn": "1.9.1",
-    "scipy": "1.17.1",
-    "torch": "2.14.1+cu126",
-    "torchvision": "0.29.1+cu126",
-    "transformers": "5.24.1",
+    "pandas": "2.2.3",
+    "sklearn": "1.6.1",
+    "scipy": "1.16.3",
+    "torch": "2.14.1+cu130",
+    "torchvision": "0.29.1+cu130",
+    "transformers": "5.22.1",
     "timm": "1.0.31",
-    "skimage": "0.26.0",
+    "skimage": "0.25.2",
     "device": "cuda",
-    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
-    "gpu_mem_GB": 8.6
+    "gpu": "Tesla T4",
+    "gpu_mem_GB": 15.6
   }
 }

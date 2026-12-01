@@ -1,9 +1,11 @@
 # features/ — đặc trưng đã trích xuất
 
 Thư mục này chứa các file đặc trưng do ba notebook sinh ra khi chạy. Các file `.npy` / `.npz` **không được commit vào git**
-(GitHub giới hạn 100 MB mỗi file); sau khi chạy đầy đủ trên Colab chúng được đưa lên GitHub Releases.
+(GitHub giới hạn 100 MB mỗi file); bản sinh ra từ lần chạy đầy đủ trên Google Colab được đưa lên GitHub Releases.
 
-**Link tải (GitHub Release `features-v1`):** `https://github.com/Zackerville/ml_tabular_text_image/releases/tag/features-v1` *(điền sau khi chạy đầy đủ)*
+**Link tải (GitHub Release `features-v1`):** `https://github.com/Zackerville/ml_tabular_text_image/releases/tag/features-v1`
+
+Release gồm ba file nén, mỗi file giải nén ra thư mục `features/`: `bai1_features.zip` (Bài 1, 30 MB), `bai2_features.zip` (Bài 2, 855 MB) và `bai3_features.zip` (Bài 3, 603 MB); dung lượng ghi theo kích thước sau giải nén.
 
 ## Quy ước
 
@@ -23,16 +25,16 @@ y_train = utils.load_npy("text_labels_train")
 
 ## Danh sách file
 
-Cột *shape* ghi theo lần chạy đầy đủ; `d` là số chiều phụ thuộc cấu hình và được in ra trong notebook.
+Cột *shape* ghi theo lần chạy đầy đủ trên Google Colab.
 
 ### Bài 1 — Hotel Booking Demand (`notebooks/01_tabular_hotel_booking.ipynb`)
 
 | Tên file | Phương pháp | Shape | dtype | Mô tả |
 |---|---|---|---|---|
-| `tabular_hotel_train_X.npy` | imputer → one-hot → StandardScaler | (n_train, d) | float32 | Ma trận đặc trưng sau tiền xử lý của tập train (bộ tiền xử lý fit trên train) |
-| `tabular_hotel_test_X.npy` | như trên, chỉ `transform` | (n_test, d) | float32 | Ma trận đặc trưng của tập test |
+| `tabular_hotel_train_X.npy` | imputer → one-hot → StandardScaler | (66567, 90) | float32 | Ma trận đặc trưng sau tiền xử lý của tập train (bộ tiền xử lý fit trên train) |
+| `tabular_hotel_test_X.npy` | như trên, chỉ `transform` | (16642, 90) | float32 | Ma trận đặc trưng của tập test |
 | `tabular_hotel_train_y.npy`, `tabular_hotel_test_y.npy` | — | (n,) | int8 | Nhãn `is_canceled` |
-| `tabular_hotel_feature_names.json` | — | d tên | — | Tên các cột của ma trận đặc trưng |
+| `tabular_hotel_feature_names.json` | — | 90 tên | — | Tên các cột của ma trận đặc trưng |
 
 ### Bài 2 — AG News (`notebooks/02_text_ag_news.ipynb`)
 

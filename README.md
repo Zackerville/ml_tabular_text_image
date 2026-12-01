@@ -97,18 +97,20 @@ ml_tabular_text_image/
 
 ## Kết quả chính
 
-Kết quả trên tập test của lần chạy đầy đủ (điền sau khi chạy xong trên Colab; số liệu lấy từ `results/*_best.json`).
+Kết quả trên tập test của lần chạy đầy đủ trên Google Colab (GPU T4), lấy từ `results/*_best.json`. Mô hình ở mỗi hướng được chọn theo cross-validation (Bài 1) hoặc theo tập validation (Bài 2, 3), không chọn theo tập test.
 
 | Bài | Hướng tiếp cận | Mô hình tốt nhất | Accuracy | F1 macro | Ghi chú |
 |---|---|---|---|---|---|
-| 1 — Hotel Booking | Truyền thống | | | | F1 lớp "hủy" = …, ROC-AUC = … |
-| 1 — Hotel Booking | Học sâu (MLP) | | | | |
-| 2 — AG News | Truyền thống (TF-IDF) | | | | |
-| 2 — AG News | Embedding + bộ phân loại | | | | |
-| 2 — AG News | Fine-tune end-to-end | | | | |
-| 3 — EuroSAT | Truyền thống (HOG + màu) | | | | |
-| 3 — EuroSAT | Đặc trưng pretrained + bộ phân loại | | | | |
-| 3 — EuroSAT | Fine-tune end-to-end | | | | |
+| 1 — Hotel Booking | Truyền thống | HistGradientBoosting | 0.769 | 0.736 | F1 lớp "hủy" = 0.642, ROC-AUC = 0.843 |
+| 1 — Hotel Booking | Học sâu (MLP) | MLP 512-256 | 0.804 | 0.736 | F1 lớp "hủy" = 0.603, ROC-AUC = 0.840 |
+| 2 — AG News | Truyền thống (TF-IDF) | TF-IDF từ 1-2 gram + ký tự 2-5 gram, Linear SVM | 0.929 | 0.928 | |
+| 2 — AG News | Embedding + bộ phân loại | RoBERTa-base (mean pooling) + MLP | 0.929 | 0.929 | |
+| 2 — AG News | Fine-tune end-to-end | RoBERTa-base | 0.950 | 0.950 | 2 epoch |
+| 3 — EuroSAT | Truyền thống (HOG + màu) | HOG + histogram màu, Random Forest | 0.814 | 0.802 | |
+| 3 — EuroSAT | Đặc trưng pretrained + bộ phân loại | ViT-B/16 + Logistic Regression | 0.966 | 0.964 | |
+| 3 — EuroSAT | Fine-tune end-to-end | ConvNeXt-Tiny | 0.985 | 0.985 | 8 epoch |
+
+Thời gian Run all đo được trên Colab: Bài 1 hết 14.5 phút, Bài 2 hết 39.8 phút, Bài 3 hết 36.8 phút.
 
 ## Tài liệu tham khảo
 

@@ -1,26 +1,26 @@
 {
   "AnnualCrop": {
-    "precision": 0.9812606473594548,
-    "recall": 0.96,
-    "f1-score": 0.970513900589722,
+    "precision": 0.9862306368330465,
+    "recall": 0.955,
+    "f1-score": 0.9703640982218459,
     "support": 600.0
   },
   "Forest": {
-    "precision": 0.9916805324459235,
+    "precision": 0.9900332225913622,
     "recall": 0.9933333333333333,
-    "f1-score": 0.9925062447960034,
+    "f1-score": 0.9916805324459235,
     "support": 600.0
   },
   "HerbaceousVegetation": {
-    "precision": 0.9800664451827242,
-    "recall": 0.9833333333333333,
-    "f1-score": 0.9816971713810316,
+    "precision": 0.9831649831649831,
+    "recall": 0.9733333333333334,
+    "f1-score": 0.9782244556113903,
     "support": 600.0
   },
   "Highway": {
-    "precision": 0.9900199600798403,
-    "recall": 0.992,
-    "f1-score": 0.991008991008991,
+    "precision": 0.99,
+    "recall": 0.99,
+    "f1-score": 0.99,
     "support": 500.0
   },
   "Industrial": {
@@ -30,15 +30,15 @@
     "support": 500.0
   },
   "Pasture": {
-    "precision": 0.9823232323232324,
-    "recall": 0.9725,
-    "f1-score": 0.9773869346733668,
+    "precision": 0.9775,
+    "recall": 0.9775,
+    "f1-score": 0.9775,
     "support": 400.0
   },
   "PermanentCrop": {
-    "precision": 0.9497098646034816,
-    "recall": 0.982,
-    "f1-score": 0.9655850540806293,
+    "precision": 0.9407265774378585,
+    "recall": 0.984,
+    "f1-score": 0.9618768328445748,
     "support": 500.0
   },
   "Residential": {
@@ -48,28 +48,28 @@
     "support": 600.0
   },
   "River": {
-    "precision": 0.9900199600798403,
-    "recall": 0.992,
-    "f1-score": 0.991008991008991,
+    "precision": 0.9880715705765407,
+    "recall": 0.994,
+    "f1-score": 0.9910269192422732,
     "support": 500.0
   },
   "SeaLake": {
-    "precision": 1.0,
-    "recall": 0.9966666666666667,
-    "f1-score": 0.998330550918197,
+    "precision": 0.9983333333333333,
+    "recall": 0.9983333333333333,
+    "f1-score": 0.9983333333333333,
     "support": 600.0
   },
-  "accuracy": 0.9859259259259259,
+  "accuracy": 0.985,
   "macro avg": {
-    "precision": 0.9855724136421049,
-    "recall": 0.9857166666666666,
-    "f1-score": 0.9856022484204516,
+    "precision": 0.9844703818283677,
+    "recall": 0.9850833333333332,
+    "f1-score": 0.9846990817446925,
     "support": 5400.0
   },
   "weighted avg": {
-    "precision": 0.9860363072808291,
-    "recall": 0.9859259259259259,
-    "f1-score": 0.9859400927183104,
+    "precision": 0.9851932738099216,
+    "recall": 0.985,
+    "f1-score": 0.9850194103629947,
     "support": 5400.0
   }
 }

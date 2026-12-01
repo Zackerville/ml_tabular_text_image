@@ -43,14 +43,14 @@
       "max_iter": 200
     },
     "val": {
-      "accuracy": 0.9703703703703703,
-      "precision_macro": 0.9694143190440647,
-      "recall_macro": 0.9690416666666666,
-      "f1_macro": 0.9691630296256367,
+      "accuracy": 0.9708333333333333,
+      "precision_macro": 0.9700275402518773,
+      "recall_macro": 0.9694583333333332,
+      "f1_macro": 0.9696712686273322,
       "f1_pos": NaN,
       "roc_auc": NaN,
-      "fit_time_s": 9.901742399903014,
-      "predict_time_s": 0.004279300104826689
+      "fit_time_s": 11.551274659,
+      "predict_time_s": 0.015932798999983788
     },
     "test": {
       "accuracy": 0.9657407407407408,
@@ -65,20 +65,20 @@
     {
       "feature": "resnet50_s64",
       "input_size": 64,
-      "accuracy": 0.9333333333333333,
-      "f1_macro": 0.9305730532442948
+      "accuracy": 0.9337962962962963,
+      "f1_macro": 0.9310762441669407
     },
     {
       "feature": "resnet50_s128",
       "input_size": 128,
-      "accuracy": 0.95,
-      "f1_macro": 0.9483010532206949
+      "accuracy": 0.950462962962963,
+      "f1_macro": 0.948849086980674
     },
     {
       "feature": "resnet50",
       "input_size": 224,
       "accuracy": 0.9685185185185186,
-      "f1_macro": 0.9675267956546169
+      "f1_macro": 0.967571069822718
     }
   ],
   "finetune": {
@@ -93,49 +93,49 @@
       "warmup_epochs": 1,
       "label_smoothing": 0.1
     },
-    "train_time_s": 683.6125199003145,
+    "train_time_s": 754.2480882989998,
     "val": {
-      "accuracy": 0.9898148148148148,
-      "precision_macro": 0.9897806356523553,
-      "recall_macro": 0.9892916666666667,
-      "f1_macro": 0.989514713926648,
+      "accuracy": 0.9893518518518518,
+      "precision_macro": 0.9891410786462395,
+      "recall_macro": 0.988875,
+      "f1_macro": 0.9889888330135397,
       "f1_pos": NaN,
       "roc_auc": NaN
     },
     "test_tta": {
-      "accuracy": 0.9859259259259259,
-      "precision_macro": 0.9855724136421049,
-      "recall_macro": 0.9857166666666666,
-      "f1_macro": 0.9856022484204516,
+      "accuracy": 0.985,
+      "precision_macro": 0.9844703818283677,
+      "recall_macro": 0.9850833333333332,
+      "f1_macro": 0.9846990817446925,
       "f1_pos": NaN,
       "roc_auc": NaN
     },
     "test_no_tta": {
-      "accuracy": 0.9861111111111112,
-      "precision_macro": 0.9857301570339061,
-      "recall_macro": 0.98605,
-      "f1_macro": 0.9858359041068223,
+      "accuracy": 0.9853703703703703,
+      "precision_macro": 0.9850485841147852,
+      "recall_macro": 0.9854166666666666,
+      "f1_macro": 0.9851547643304397,
       "f1_pos": NaN,
       "roc_auc": NaN
     }
   },
-  "runtime_min": 18.6,
+  "runtime_min": 36.8,
   "env": {
-    "python": "3.11.9",
-    "platform": "Windows-10-10.0.19045-SP0",
-    "cpu_count": 16,
+    "python": "3.13.16",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "cpu_count": 2,
     "quick_run": false,
     "numpy": "2.4.6",
-    "pandas": "3.1.1",
-    "sklearn": "1.9.1",
-    "scipy": "1.17.1",
-    "torch": "2.14.1+cu126",
-    "torchvision": "0.29.1+cu126",
-    "transformers": "5.24.1",
+    "pandas": "2.2.3",
+    "sklearn": "1.6.1",
+    "scipy": "1.16.3",
+    "torch": "2.14.1+cu130",
+    "torchvision": "0.29.1+cu130",
+    "transformers": "5.22.1",
     "timm": "1.0.31",
-    "skimage": "0.26.0",
+    "skimage": "0.25.2",
     "device": "cuda",
-    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
-    "gpu_mem_GB": 8.6
+    "gpu": "Tesla T4",
+    "gpu_mem_GB": 15.6
   }
 }
