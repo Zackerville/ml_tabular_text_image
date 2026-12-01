@@ -1,5 +1,14 @@
 # Classic Machine Learning on Tabular, Text, Image dataset
 
+| | |
+|---|---|
+| Môn học | Học máy (Machine Learning) |
+| Mã môn học | CO3117 |
+| Học kỳ, năm học | Học kỳ I, năm học 2026-2027 (HK261) |
+| Đơn vị | Khoa Khoa học và Kỹ thuật Máy tính, Trường Đại học Bách Khoa, ĐHQG-HCM |
+| Giảng viên hướng dẫn | Trương Vĩnh Lân |
+| Sinh viên thực hiện | Ngô Thái Minh Tiến, MSSV 2252809 |
+
 ## Mục tiêu
 
 Xây dựng và so sánh có hệ thống các pipeline học máy trên ba loại dữ liệu, mỗi loại một bài:
