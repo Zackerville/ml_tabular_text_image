@@ -1,4 +1,4 @@
-# Classuic Machine Learning on Tabular, Text, Image dataset
+# Classic Machine Learning on Tabular, Text, Image dataset
 
 ## Mục tiêu
 
