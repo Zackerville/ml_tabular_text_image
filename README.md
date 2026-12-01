@@ -7,7 +7,7 @@
 | Học kỳ, năm học | Học kỳ I, năm học 2026-2027 (HK261) |
 | Đơn vị | Khoa Khoa học và Kỹ thuật Máy tính, Trường Đại học Bách Khoa, ĐHQG-HCM |
 | Giảng viên hướng dẫn | Trương Vĩnh Lân |
-| Sinh viên thực hiện | Ngô Thái Minh Tiến, MSSV 2252809 |
+| Sinh viên thực hiện | Ngô Thái Minh Tiến, MSSV 2252809, tien.ngozack2004@hcmut.edu.vn |
 
 ## Mục tiêu
 
