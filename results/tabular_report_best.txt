@@ -1,0 +1,8 @@
+              precision    recall  f1-score   support
+
+   Không hủy     0.8798    0.7964    0.8360     11937
+         Hủy     0.5836    0.7239    0.6462      4705
+
+    accuracy                         0.7759     16642
+   macro avg     0.7317    0.7602    0.7411     16642
+weighted avg     0.7961    0.7759    0.7824     16642

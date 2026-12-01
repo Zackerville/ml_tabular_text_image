@@ -1,0 +1,35 @@
+# data & generated artefacts (re-created by the notebooks)
+data/
+results/cache/
+results/quick/
+features/quick/
+*.npy
+*.npz
+*.h5
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# local-only documents (not published)
+milestone.md
+reports/*
+!reports/.gitkeep
+
+# python / jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# secrets & local settings
+.env
+.env.*
+*.token
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

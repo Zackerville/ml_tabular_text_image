@@ -1,0 +1,118 @@
+{
+  "task": "text",
+  "dataset": "AG News",
+  "sources": [
+    "https://raw.githubusercontent.com/mhjabreel/CharCnn_Keras/master/data/ag_news_csv/train.csv",
+    "https://raw.githubusercontent.com/mhjabreel/CharCnn_Keras/master/data/ag_news_csv/test.csv"
+  ],
+  "quick_run": false,
+  "seed": 42,
+  "sizes": {
+    "train": 108000,
+    "val": 12000,
+    "test": 7600
+  },
+  "max_len": 128,
+  "selection": "F1 macro on the validation split (10% of train)",
+  "best_traditional": {
+    "feature": "tfidf_w1-2+c2-5",
+    "model": "linear_svm",
+    "params": {
+      "C": 0.5
+    },
+    "val": {
+      "accuracy": 0.932,
+      "precision_macro": 0.9319087931654491,
+      "recall_macro": 0.9319999999999999,
+      "f1_macro": 0.9318802241076852,
+      "f1_pos": NaN,
+      "roc_auc": NaN,
+      "fit_time_s": 11.769479000009596,
+      "predict_time_s": 0.03930129995569587
+    },
+    "test": {
+      "accuracy": 0.9285526315789474,
+      "precision_macro": 0.9284901783652766,
+      "recall_macro": 0.9285526315789474,
+      "f1_macro": 0.9284253665544447,
+      "f1_pos": NaN,
+      "roc_auc": NaN
+    }
+  },
+  "best_embedding": {
+    "feature": "roberta_mean",
+    "model": "mlp",
+    "params": {
+      "hidden": [
+        512
+      ],
+      "dropout": 0.2
+    },
+    "val": {
+      "accuracy": 0.93225,
+      "precision_macro": 0.9325113487742777,
+      "recall_macro": 0.9322499999999999,
+      "f1_macro": 0.9321233506450988,
+      "f1_pos": NaN,
+      "roc_auc": NaN,
+      "fit_time_s": 4.453661900013685,
+      "predict_time_s": 0.02289519994519651
+    },
+    "test": {
+      "accuracy": 0.9284210526315789,
+      "precision_macro": 0.9288136458615277,
+      "recall_macro": 0.9284210526315789,
+      "f1_macro": 0.9283096731916365,
+      "f1_pos": NaN,
+      "roc_auc": NaN
+    }
+  },
+  "finetune": {
+    "model": "roberta-base",
+    "cfg": {
+      "epochs": 2,
+      "lr": 2e-05,
+      "batch_size": 32,
+      "warmup_ratio": 0.06,
+      "weight_decay": 0.01,
+      "max_len": 128,
+      "evals_per_epoch": 2
+    },
+    "train_time_s": 862.9899689001031,
+    "val": {
+      "accuracy": 0.9495,
+      "precision_macro": 0.9496281490148272,
+      "recall_macro": 0.9495,
+      "f1_macro": 0.9495251928784147,
+      "f1_pos": NaN,
+      "roc_auc": NaN
+    },
+    "test": {
+      "accuracy": 0.9482894736842106,
+      "precision_macro": 0.9483493497900741,
+      "recall_macro": 0.9482894736842106,
+      "f1_macro": 0.9482586753968524,
+      "f1_pos": NaN,
+      "roc_auc": NaN
+    }
+  },
+  "runtime_min": 21.8,
+  "env": {
+    "python": "3.11.9",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "cpu_count": 16,
+    "quick_run": false,
+    "numpy": "2.4.6",
+    "pandas": "3.1.1",
+    "sklearn": "1.9.1",
+    "scipy": "1.17.1",
+    "torch": "2.14.1+cu126",
+    "torchvision": "0.29.1+cu126",
+    "transformers": "5.24.1",
+    "timm": "1.0.31",
+    "skimage": "0.26.0",
+    "device": "cuda",
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+    "gpu_mem_GB": 8.6
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "task": "image",
+  "dataset": "EuroSAT RGB",
+  "source": "https://huggingface.co/datasets/torchgeo/eurosat/resolve/c877bcd43f099cd0196738f714544e355477f3fd/EuroSAT.zip",
+  "quick_run": false,
+  "seed": 42,
+  "sizes": {
+    "train": 19440,
+    "val": 2160,
+    "test": 5400
+  },
+  "classes": [
+    "AnnualCrop",
+    "Forest",
+    "HerbaceousVegetation",
+    "Highway",
+    "Industrial",
+    "Pasture",
+    "PermanentCrop",
+    "Residential",
+    "River",
+    "SeaLake"
+  ],
+  "selection": "F1 macro on the validation split (10% of train)",
+  "best_traditional": {
+    "feature": "hogcolor",
+    "model": "random_forest",
+    "test": {
+      "accuracy": 0.8142592592592592,
+      "precision_macro": 0.8030897685279255,
+      "recall_macro": 0.8052666666666666,
+      "f1_macro": 0.8016574528469496,
+      "f1_pos": NaN,
+      "roc_auc": NaN
+    }
+  },
+  "best_pretrained_features": {
+    "feature": "vit_base",
+    "timm_model": "vit_base_patch16_224.augreg2_in21k_ft_in1k",
+    "model": "logreg",
+    "params": {
+      "C": 0.01,
+      "max_iter": 200
+    },
+    "val": {
+      "accuracy": 0.9703703703703703,
+      "precision_macro": 0.9694143190440647,
+      "recall_macro": 0.9690416666666666,
+      "f1_macro": 0.9691630296256367,
+      "f1_pos": NaN,
+      "roc_auc": NaN,
+      "fit_time_s": 9.901742399903014,
+      "predict_time_s": 0.004279300104826689
+    },
+    "test": {
+      "accuracy": 0.9657407407407408,
+      "precision_macro": 0.9647403046615375,
+      "recall_macro": 0.9641666666666666,
+      "f1_macro": 0.9643802961095453,
+      "f1_pos": NaN,
+      "roc_auc": NaN
+    }
+  },
+  "input_size_ablation": [
+    {
+      "feature": "resnet50_s64",
+      "input_size": 64,
+      "accuracy": 0.9333333333333333,
+      "f1_macro": 0.9305730532442948
+    },
+    {
+      "feature": "resnet50_s128",
+      "input_size": 128,
+      "accuracy": 0.95,
+      "f1_macro": 0.9483010532206949
+    },
+    {
+      "feature": "resnet50",
+      "input_size": 224,
+      "accuracy": 0.9685185185185186,
+      "f1_macro": 0.9675267956546169
+    }
+  ],
+  "finetune": {
+    "backbone": "convnext_tiny.fb_in22k_ft_in1k",
+    "cfg": {
+      "input_size": 224,
+      "epochs": 8,
+      "batch_size": 64,
+      "lr_head": 0.0002,
+      "lr_backbone": 5e-05,
+      "weight_decay": 0.05,
+      "warmup_epochs": 1,
+      "label_smoothing": 0.1
+    },
+    "train_time_s": 683.6125199003145,
+    "val": {
+      "accuracy": 0.9898148148148148,
+      "precision_macro": 0.9897806356523553,
+      "recall_macro": 0.9892916666666667,
+      "f1_macro": 0.989514713926648,
+      "f1_pos": NaN,
+      "roc_auc": NaN
+    },
+    "test_tta": {
+      "accuracy": 0.9859259259259259,
+      "precision_macro": 0.9855724136421049,
+      "recall_macro": 0.9857166666666666,
+      "f1_macro": 0.9856022484204516,
+      "f1_pos": NaN,
+      "roc_auc": NaN
+    },
+    "test_no_tta": {
+      "accuracy": 0.9861111111111112,
+      "precision_macro": 0.9857301570339061,
+      "recall_macro": 0.98605,
+      "f1_macro": 0.9858359041068223,
+      "f1_pos": NaN,
+      "roc_auc": NaN
+    }
+  },
+  "runtime_min": 18.6,
+  "env": {
+    "python": "3.11.9",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "cpu_count": 16,
+    "quick_run": false,
+    "numpy": "2.4.6",
+    "pandas": "3.1.1",
+    "sklearn": "1.9.1",
+    "scipy": "1.17.1",
+    "torch": "2.14.1+cu126",
+    "torchvision": "0.29.1+cu126",
+    "transformers": "5.24.1",
+    "timm": "1.0.31",
+    "skimage": "0.26.0",
+    "device": "cuda",
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+    "gpu_mem_GB": 8.6
+  }
+}

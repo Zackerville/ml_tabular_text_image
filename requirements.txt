@@ -1,0 +1,32 @@
+# Google Colab đã cài sẵn toàn bộ các gói dưới đây, nên notebook KHÔNG chạy
+# `pip install -r requirements.txt` trên Colab (ghim phiên bản có thể làm vỡ torch/CUDA của Colab).
+# Mỗi notebook chỉ tự `pip install -q <gói>` khi lệnh import thất bại (modules/utils.py::ensure_packages).
+#
+# File này dành cho việc chạy ở máy cá nhân: `pip install -r requirements.txt`
+# (với GPU, cài torch/torchvision theo hướng dẫn tại https://pytorch.org trước).
+# Chỉ ghi phiên bản tối thiểu, không ghim phiên bản cụ thể.
+
+numpy>=1.26
+pandas>=2.0
+scipy>=1.11
+scikit-learn>=1.4
+matplotlib>=3.8
+seaborn>=0.13
+tqdm>=4.66
+requests>=2.31
+pillow>=10.0
+scikit-image>=0.22
+h5py>=3.9
+
+# học sâu (Bài 2, Bài 3 và phần mở rộng MLP của Bài 1)
+torch>=2.3
+torchvision>=0.18
+transformers>=4.41
+accelerate>=0.30
+timm>=1.0
+
+# chạy notebook và kiểm thử ở máy cá nhân
+ipykernel>=6.0
+nbconvert>=7.0
+pytest>=8.0
+ruff>=0.5

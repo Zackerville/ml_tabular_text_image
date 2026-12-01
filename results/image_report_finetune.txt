@@ -1,0 +1,16 @@
+                      precision    recall  f1-score   support
+
+          AnnualCrop     0.9813    0.9600    0.9705       600
+              Forest     0.9917    0.9933    0.9925       600
+HerbaceousVegetation     0.9801    0.9833    0.9817       600
+             Highway     0.9900    0.9920    0.9910       500
+          Industrial     0.9940    0.9920    0.9930       500
+             Pasture     0.9823    0.9725    0.9774       400
+       PermanentCrop     0.9497    0.9820    0.9656       500
+         Residential     0.9967    0.9933    0.9950       600
+               River     0.9900    0.9920    0.9910       500
+             SeaLake     1.0000    0.9967    0.9983       600
+
+            accuracy                         0.9859      5400
+           macro avg     0.9856    0.9857    0.9856      5400
+        weighted avg     0.9860    0.9859    0.9859      5400
