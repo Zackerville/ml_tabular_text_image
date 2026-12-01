@@ -396,7 +396,7 @@ def plot_mean_rgb_by_class(images: np.ndarray, labels, class_names, save_as: str
         ax.add_patch(plt.Rectangle((i - 0.39, -14), 0.78, 9, color=colour, clip_on=False))
     ax.set_xticks(x, stats["class"], rotation=45, ha="right")
     ax.tick_params(axis="x", pad=14)
-    ax.set_ylabel("giá trị trung bình (0–255)")
+    ax.set_ylabel("giá trị trung bình (0-255)")
     ax.set_title("Màu RGB trung bình theo lớp (ô màu = màu trung bình)")
     ax.legend(fontsize=8)
     fig.tight_layout()
