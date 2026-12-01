@@ -1,15 +1,4 @@
-# Bài tập lớn môn Học máy — HK1 2026–2027
-
-| | |
-|---|---|
-| **Môn học** | Học máy (Machine Learning) |
-| **Mã môn học** | `{{MA_MON}}` |
-| **Học kỳ / Năm học** | Học kỳ I, năm học 2026–2027 |
-| **Đơn vị** | Khoa Khoa học và Kỹ thuật Máy tính, Trường Đại học Bách Khoa – ĐHQG-HCM |
-| **Giảng viên hướng dẫn** | `{{GVHD}}` |
-| **Sinh viên thực hiện** | `{{HO_TEN}}` — MSSV `{{MSSV}}` — `{{EMAIL}}` |
-
-Bài làm cá nhân (đã được giảng viên cho phép).
+# Classic Machine Learning on Tabular, Text, Image dataset
 
 ## Mục tiêu
 
